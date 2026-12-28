@@ -1,24 +1,67 @@
-
 function show(page) {
   const view = document.getElementById('page-view');
 
-  if (page === 'Watch Ads') {
-    view.innerHTML = `
-      <section style="background:#202020;padding:22px;border:1px solid #c9a43b;border-radius:18px;margin-top:25px;">
-        <h2 style="color:#f5c84c;">📺 Watch Ads</h2>
-        <p>Daily Limit: 15 Ads</p>
-        <p>Watched Ads: 0 / 15</p>
-        <p>Today's Earnings: Not available</p>
-        <button onclick="alert('Real advertisements are not connected yet.')"
-        style="width:100%;padding:16px;background:#d6ad3b;color:#111;border:0;border-radius:12px;font-weight:bold;">
+  const pages = {
+    Home: `
+      <h2>🏠 Welcome to MS STORE</h2>
+      <p>Your dashboard is ready.</p>
+    `,
+
+    Wallet: `
+      <h2>💰 My Wallet</h2>
+      <div class="wallet">
+        <p>USD Balance</p>
+        <h2>$0.00</h2>
+        <p>BDT Balance</p>
+        <h2>৳0.00</h2>
+      </div>
+      <p>Demo balance. Live account connection is not active.</p>
+    `,
+
+    Exchange: `
+      <h2>💱 Exchange</h2>
+      <p>Demo exchange rate: 1 USD = ৳120</p>
+      <p>Live exchange is not connected yet.</p>
+    `,
+
+    Tasks: `
+      <h2>📋 Tasks</h2>
+      <p>No active tasks available.</p>
+      <p>New tasks will appear here.</p>
+    `,
+
+    'Watch Ads': `
+      <h2>📺 Watch Ads</h2>
+      <p>Daily Limit: 15 Ads</p>
+      <p>Watched Ads: 0 / 15</p>
+      <p>Today's Earnings: ৳0.00</p>
+      <button onclick="alert('Real advertisements are not connected yet.')">
         ▶ Watch Ad
-        </button>
-        <p style="color:#aaa;font-size:13px;">Demo page. No real ads or earnings yet.</p>
-        <button onclick="show('Home')" style="padding:12px;margin-top:12px;">← Back Home</button>
-      </section>`;
-    view.scrollIntoView({behavior:'smooth'});
-  } else {
-    view.innerHTML = '';
-    if (page !== 'Home') alert(page + ' section will be connected later.');
-  }
+      </button>
+      <p>Demo only. No real ads or earnings.</p>
+    `,
+
+    Referral: `
+      <h2>👥 Referral</h2>
+      <p>Your Referral Code</p>
+      <h3>MS-DEMO</h3>
+      <p>Referral tracking is not connected yet.</p>
+    `,
+
+    Withdraw: `
+      <h2>💸 Withdraw</h2>
+      <p>Withdrawal requests are not connected yet.</p>
+      <p>No real payment can be made from this demo.</p>
+    `,
+
+    Profile: `
+      <h2>👤 My Profile</h2>
+      <p>Name: Sunny Boss</p>
+      <p>Account: Demo</p>
+      <p>Status: Not verified</p>
+    `
+  };
+
+  view.innerHTML = pages[page] || pages.Home;
+  view.scrollIntoView({ behavior: 'smooth' });
 }
