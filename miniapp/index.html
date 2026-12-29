@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MS STORE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">MS <span>STORE</span></div>
+  <div class="profile">👤</div>
+</header>
+
+<main>
+  <p class="welcome">WELCOME BACK 👋</p>
+  <h2>Sunny Boss</h2>
+
+  <section class="wallet">
+    <p>Total Wallet Balance</p>
+    <h1>$0.00</h1>
+    <div class="balances">
+      <div>🇺🇸 USD <b>$0.00</b></div>
+      <div>🇧🇩 BDT <b>৳0.00</b></div>
+    </div>
+  </section>
+
+  <h3>Quick Actions</h3>
+  <section class="actions">
+    <button onclick="show('Wallet')">💰<span>Wallet</span></button>
+    <button onclick="show('Exchange')">💱<span>Exchange</span></button>
+    <button onclick="show('Tasks')">📋<span>Tasks</span></button>
+    <button onclick="show('Watch Ads')">📺<span>Watch Ads</span></button>
+    <button onclick="show('Referral')">👥<span>Referral</span></button>
+    <button onclick="show('Withdraw')">💸<span>Withdraw</span></button>
+    <button onclick="show('Profile')">👤<span>Profile</span></button>
+  </section>
+
+  <section id="page-view"></section>
+
+  <section class="notice">
+    <h3>📢 Notice</h3>
+    <p>Welcome to MS STORE. Your dashboard is ready!</p>
+  </section>
+</main>
+
+<nav>
+  <button onclick="show('Home')">🏠<small>Home</small></button>
+  <button onclick="show('Tasks')">📋<small>Tasks</small></button>
+  <button onclick="show('Wallet')">💰<small>Wallet</small></button>
+  <button onclick="show('Profile')">👤<small>Profile</small></button>
+</nav>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

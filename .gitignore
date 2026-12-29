@@ -1,0 +1,5 @@
+.env
+msstore.db
+*_backup*
+__pycache__/
+*.pyc
